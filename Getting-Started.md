@@ -10,4 +10,4 @@
 1. Firstly set using directive in your file with `craftersmine.Packager.Lib.Core` namespace
   * Also recommend to set `using craftersmine.Packager.Lib.Core.Exceptions` to handle exceptions
 
-![](github.com/craftersmine/packager/raw/master/wikiimages/usages.png)
+![](https://github.com/craftersmine/packager/raw/master/wikiimages/usages.png)
