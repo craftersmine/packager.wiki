@@ -2,7 +2,8 @@
 ## Importing an library in your project
 1. Download a library from [Releases](https://github.com/craftersmine/packager/releases) page
 1. Open a solution explorer in Visual Studio and select your project
-1. Create a reference to DLL file
+1. Create a reference to DLL file!
+[Adding reference](https://github.com/craftersmine/packager/raw/master/wikiimages/add-reference.png)
 
 ## Usage in code
 1. Firstly set using directive in your file with `craftersmine.Packager.Lib.Core` namespace
