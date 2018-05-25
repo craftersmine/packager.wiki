@@ -10,4 +10,5 @@ All releases is deployed at this [page](https://github.com/craftersmine/packager
 * Fast reading of files without extraction
 
 ## Important note
-That project _created currently moslty by me_. Most of code written by me if you want to help, you're welcome
+That project _created currently moslty by me_. Most of code written by me if you want to help, you're welcome.
+And this project currently stable but no software without errors, if you find bug or something else, please create an issue [here](https://github.com/craftersmine/packager/issues)
